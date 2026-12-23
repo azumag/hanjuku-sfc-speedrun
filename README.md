@@ -16,12 +16,10 @@
 
 
 ## 各チャート
-- [1話](charts/1.md)
-- [2話](charts/2.md)
-- [3話](charts/3.md)
+[一覧はこちら](charts/README.md)。人間用と、自動プレイのボット用を分けて置いています。
 
-### 簡易版
-- [3話](charts/beginner/3.md)
+- 人間用: [`charts/human/`](charts/human/)
+- ボット用: [`charts/bot/`](charts/bot/README.md)
 
 # 全体知識
 
