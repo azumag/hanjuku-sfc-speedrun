@@ -20,4 +20,6 @@
 ## ボット用
 
 - [読み方と進み具合](bot/README.md)
-- [1話](bot/1.md)・[2話](bot/2.md)・[3話](bot/3.md)・[4話](bot/4.md)・[5話](bot/5.md)
+- [共通の戦い方](bot/common.md)
+- [1話](bot/1.md)・[2話](bot/2.md)・[3話](bot/3.md)・[4話](bot/4.md)・[5話](bot/5.md)・[6話](bot/6.md)
+- [7話](bot/7.md)・[8話](bot/8.md)・[9話](bot/9.md)・[10話](bot/10.md)・[11話](bot/11.md)・[12話](bot/12.md)
